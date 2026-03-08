@@ -1,0 +1,8 @@
+streamlit>=1.32.0
+groq>=0.5.0
+arxiv>=2.1.0
+sentence-transformers>=2.6.0
+chromadb>=0.4.22
+plotly>=5.19.0
+numpy>=1.26.0
+pandas>=2.2.0
